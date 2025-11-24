@@ -3,13 +3,15 @@
 클래스카드 매칭 게임을 자동으로 플레이합니다.
 13,000점 이상 달성 가능
 
+https://github.com/user-attachments/assets/aab54793-6bd4-40bb-a3be-a809c3b48600
+
 > [!Warning]
 > 교육 및 연습 목적으로만 사용 바랍니다
 
 ## 설치 방법
 
 1. 브라우저에 **Tampermonkey** 설치
-2. Tampermonkey 열고 **새 스크립트 추가** 선택
+2. Tampermonkey 열고 **새 스크립트 만들기** 선택
 3. `classcard-macro.js` 파일의 전체 코드 붙여넣고 저장
 4. 페이지 새로고침 시 자동으로 동작
 
